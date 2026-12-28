@@ -1,7 +1,7 @@
 # Prediction of Diabetes using SVM
 
 ## Project Overview
-This project uses SVM to predict if the person has diabetes or not based relatable features
+This project uses SVM to predict if the person has diabetes or not based on relatable features
 
 ## Technologies Used
 - Python
@@ -28,7 +28,7 @@ The dataset contains information, including:
 2. Perform exploratory data analysis (EDA).
 3. Handle missing values.
 4. Split the dataset into training and testing sets.
-5. Build a Linear SVM model.
+5. Build SVM model.
 7. Train and evaluate the model.
 
 ## Model Evaluation
